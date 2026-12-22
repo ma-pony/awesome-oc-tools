@@ -39,6 +39,7 @@ A curated, creator-first directory of **free Original Character (OC) creators, c
 - [CharacterHub](https://characterhub.com/) — Open-registration hub for organizing original characters, traits, relationships, and worldbuilding notes.
 - [Unvale](https://unvale.io/) — Indie community and OC showcase platform for sharing written bios, art galleries, and world lore.
 - [Refsheet.net](https://refsheet.net/) — Clean character reference sheet archive with palette swatches and commission specs.
+- [Quarry](https://thestoryshack.com/writer/) — Keep character profiles beside your draft and link each character to relatives, rivals and places. Free plan with optional Premium, account required.
 - [Toyhouse](https://toyhou.se/) — Invite-based veteran archive for character trading, HTML/CSS profiles, and multi-artist galleries.
 - [Art Fight](https://artfight.net/) — Annual creative art trading game centered around drawing other creators' original characters.
 - [Carrd](https://carrd.co/) — Lightweight one-page builders widely used by fandom creators for OC carrds and lore directories.
